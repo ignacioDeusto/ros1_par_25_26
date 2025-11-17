@@ -1,4 +1,4 @@
-# Robótica y Automatización Inteligente - Entorno de desarrollo
+# Programación Avanzada en Robótica - Entorno de desarrollo
 
 Este repositorio proporciona un entorno de trabajo basado en ROS (Robot Operating System) para la asignatura programación avanzada en robótica del grado en ingeniería robótica de la Universidad de Deusto. El entorno está empaquetado en contenedores Docker para asegurar la portabilidad y facilidad de uso.
 
