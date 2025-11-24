@@ -45,10 +45,10 @@ Para el uso personal fuera del laboratorio se recomienda utilizar el contenedor 
 Clona este repositorio en tu máquina local:
 
 ```bash
-git clone https://github.com/ignacioDeusto/ros1_mucsi.git
+git clone https://github.com/ignacioDeusto/ros1_par_25_26.git
 ```
 ```bash
-cd ros1_mucsi
+cd ros1_par_25_26
 ```
 
 ### 2. Construir la imagen de los contenedores
